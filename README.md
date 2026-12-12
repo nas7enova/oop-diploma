@@ -1,0 +1,1 @@
+copy settings.example.py settings.py   # впишите свой токен
